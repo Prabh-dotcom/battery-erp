@@ -1,0 +1,27 @@
+//- extends base.pug  
+
+//- block scripts 
+//-     script(src='/static/index.js')
+
+//- block style
+//-     style
+//-       include ../static/style.css
+
+//- block content 
+//-     | Contact Us     
+
+block content
+
+  section.contact
+
+    h2 Contact Us
+
+    form(action="/contact" method="post")
+
+      input(type="text" placeholder="Your Name" name="name")
+
+      input(type="email" placeholder="Your Email" name="email")
+
+      textarea(placeholder="Your Message" name="desc")
+
+      button(type="submit" name="submit") Send Message

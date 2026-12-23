@@ -1,0 +1,41 @@
+//- //- m is template ko bhr rha hu-base.pug ko bhr rha hu 
+//- extends base.pug  
+
+//- block scripts 
+//-     script(src='/static/index.js')
+
+//- block style
+//-     style
+//-       include ../static/style.css
+
+//- block content 
+//-     section#introSection
+//-         div Welcome to Harry's Dance Academy
+//-         div.small Eat Sleep Dance Repeat
+//-     section#sponsorsSection
+//-         h2 Our Sponsors          
+
+
+extends base.pug
+
+block content
+
+  section.hero
+    h2 Welcome to Dance Academy
+    p Learn Hip Hop, Bollywood, Contemporary & More
+
+    button(onclick="joinNow()") Join Now
+
+  section.features
+
+    .card
+      h3 Professional Trainers
+      p Learn from experienced dancers
+
+    .card
+      h3 Multiple Styles
+      p HipHop, Salsa, Classical and more
+
+    .card
+      h3 Flexible Timings
+      p Morning and evening batches available

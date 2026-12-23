@@ -1,0 +1,18 @@
+{
+  "name": "harry-dance-academy",
+  "version": "1.0.0",
+  "description": "this is a dance academy website",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "prabhjot",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.3.1",
+    "nodemon": "^3.1.14",
+    "pug": "^3.0.3"
+  }
+}

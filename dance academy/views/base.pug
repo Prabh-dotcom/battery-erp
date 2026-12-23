@@ -1,0 +1,55 @@
+//- html
+//-     head
+//-         title Harry's Dance Academy
+//-         block scripts
+//-         block style
+
+//-     body
+//-         nav#navbar
+//-             ul
+//-                 div#logo
+//-                     img(src="/static/img/logo.png")
+//-                     | HDA
+//-                 li
+//-                     a(href="/") Home
+//-                 li
+//-                     a(href="/") About
+//-                 li
+//-                     a(href="/") Services
+//-                 li
+//-                     a(href="/") Class Info
+//-                 li
+//-                     a(href="/") Contact Us
+
+//-         block content
+
+//-         footer#footer
+//-             | our footer here
+
+
+doctype html
+html
+  head
+    title Dance Academy
+    link(rel="stylesheet", href="../static//style.css")
+    script(src="/static/js/script.js" defer)
+
+  body
+
+    header
+      nav.navbar
+        h1.logo Dance Academy
+        ul
+          li
+            a(href="/") Home
+          li
+            a(href="/about") About
+          li
+            a(href="/classes") Classes
+          li
+            a(href="/contact") Contact
+
+    block content
+
+    footer
+      p © 2026 Dance Academy | All Rights Reserved
